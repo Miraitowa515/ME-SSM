@@ -1,0 +1,10 @@
+# ninja log v5
+0	20453	1728358850681091653	/data1/ww/CFEDANet/kernels/selective_scan/build/temp.linux-x86_64-cpython-310/csrc/selective_scan/cus/selective_scan_core_fwd.o	6fd4c13bc704ae1c
+0	23917	1728358854157089335	/data1/ww/CFEDANet/kernels/selective_scan/build/temp.linux-x86_64-cpython-310/csrc/selective_scan/cus/selective_scan.o	3ccbc27031f4fae3
+0	61615	1728358891825064860	/data1/ww/CFEDANet/kernels/selective_scan/build/temp.linux-x86_64-cpython-310/csrc/selective_scan/cus/selective_scan_core_bwd.o	9d71b01f6baf8356
+5	18437	1728358911329052642	/data1/ww/CFEDANet/kernels/selective_scan/build/temp.linux-x86_64-cpython-310/csrc/selective_scan/cusndstate/selective_scan_core_fwd.o	e635597ccaf1d259
+5	22913	1728358915813049874	/data1/ww/CFEDANet/kernels/selective_scan/build/temp.linux-x86_64-cpython-310/csrc/selective_scan/cusndstate/selective_scan_ndstate.o	44dff85c1622db45
+5	59477	1728358952337027898	/data1/ww/CFEDANet/kernels/selective_scan/build/temp.linux-x86_64-cpython-310/csrc/selective_scan/cusndstate/selective_scan_core_bwd.o	1da77ed1fc843283
+8	23395	1728358976749013746	/data1/ww/CFEDANet/kernels/selective_scan/build/temp.linux-x86_64-cpython-310/csrc/selective_scan/cusoflex/selective_scan_oflex.o	f5409e0d0635f42c
+7	28126	1728358981457011063	/data1/ww/CFEDANet/kernels/selective_scan/build/temp.linux-x86_64-cpython-310/csrc/selective_scan/cusoflex/selective_scan_core_fwd.o	767d991c488e06d7
+7	93766	1728359047084975176	/data1/ww/CFEDANet/kernels/selective_scan/build/temp.linux-x86_64-cpython-310/csrc/selective_scan/cusoflex/selective_scan_core_bwd.o	79c379ddc8122b9a
